@@ -1,6 +1,6 @@
 cask "whozmove" do
-  version "0.3.0"
-  sha256 "2835f022807b0ded48b63b637f987bc57d54f434c2c1d3f5a8738cc50351818d"
+  version "0.4.2"
+  sha256 "9bb6aa419be4bcdf9106c3db16c57304697d27749be0f5e1f932cfb1b855498b"
 
   url "https://github.com/whozmove/whozmove/releases/download/v#{version}/Whozmove-#{version}.zip"
   name "Whozmove"
